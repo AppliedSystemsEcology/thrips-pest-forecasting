@@ -3,12 +3,12 @@ import matplotlib.pyplot as plt
 
 # change working directory to main project folder path
 import os
-os.chdir(r"C:/Users/mykal/OneDrive/Documents/ansc597/project_all/thrips-pest-forecasting")
+os.chdir(r"PATH/TO/PROJECT/FOLDER")
 
 
 # load data
 # Load data file
-df = pd.read_excel("C:/Users/mykal/OneDrive/Documents/ansc597/project_all/thrips-pest-forecasting/data/StickyCardCounts_2026_NJ.xlsx") 
+df = pd.read_excel("PROJECT/thrips-pest-forecasting/data/StickyCardCounts_2026_NJ.xlsx") 
 
 # strip spaces from column names
 df.columns = df.columns.str.strip()
