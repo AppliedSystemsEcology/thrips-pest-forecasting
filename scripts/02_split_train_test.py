@@ -288,7 +288,7 @@ print("Regressor R² (positives only):", r2_score(y_count[m], oof_cond[m]))
 # so it makes since for me to use it over baselines
 
 # I'm interpreting this performance with caution since the data isnt from the same year.
-# this mainly serves as a pipeline for when I have the accurate data\
+# this mainly serves as a pipeline for when I have the accurate data
 
 # try model on test set
 X_test = test_df[features]
