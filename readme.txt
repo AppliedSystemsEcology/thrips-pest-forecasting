@@ -1,9 +1,9 @@
 What do you predict?
 A number
-'thrips_count' to determine pest pressure over time
+'thrips_count' to determine pest pressure at new sites
 
 What is one row, and what will the model meet?
-Rows over time, the model will predict later days
+Rows over time at different sites, the model will predict new sites
 
 How many things do you predict?
 One target -> thrips pest pressure
@@ -17,4 +17,5 @@ The combination of 'state', 'site_abbr', and 'card_direction' tell the location 
 Which column is time?
 'set_date': the date the sticky card was deployed in the tunnel
 'col_date': the date the sticky card was collected from the tunnel
+'dayofyear': new column added to treat date as a number
 
